@@ -1,0 +1,3 @@
+displayName = Mimic Chest Pet as Piggy Bank
+author = Kurcha
+version = 0.1
