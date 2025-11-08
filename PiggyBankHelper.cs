@@ -62,12 +62,11 @@ namespace MimicPetIsAPigggyBank
                 Player.chestY = pos.Y;
                 Player.SetTalkNPC(-1);
                 Main.SetNPCShopIndex(0);
-                Main.NewText("Flag is set", Color.LightGreen);
                 SoundEngine.PlaySound(in SoundID.MenuOpen);
+                Main.LocalPlayer.mouseInterface = true;
             }
             else
             {
-                Main.NewText("Flag is reset!", Color.Red);
                 Player.chest = -1;
                 modPlayer.HasShadowChestBeenOpened = null;
                 SoundEngine.PlaySound(in SoundID.MenuClose);
