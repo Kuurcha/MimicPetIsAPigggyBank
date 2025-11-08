@@ -1,5 +1,4 @@
 ﻿using Terraria;
-using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace MimicPetIsAPigggyBank.Items
@@ -16,23 +15,23 @@ namespace MimicPetIsAPigggyBank.Items
                 return;
             }
 
-            if (IsInterceptingAShadowMimic)
-            {
+            //if (IsInterceptingAShadowMimic)
+            //{
 
-                Player player = Main.LocalPlayer;
-                player.cursorItemIconEnabled = true;
-                player.cursorItemIconID = ItemID.OrnateShadowKey;
-            }
+            //    Player player = Main.LocalPlayer;
+            //    player.cursorItemIconEnabled = true;
+            //    player.cursorItemIconID = ItemID.OrnateShadowKey;
+            //}
 
 
-            if (HasShadowChestBeenOpened != null
-                && HasShadowChestBeenOpened.Value
-                && base.Player.chest != -2
+            //if (HasShadowChestBeenOpened != null
+            //    && HasShadowChestBeenOpened.Value
+            //    && base.Player.chest != -2
 
-                )
-            {
-                HasShadowChestBeenOpened = false;
-            }
+            //    )
+            //{
+            //    HasShadowChestBeenOpened = false;
+            //}
 
 
         }

@@ -1,1 +1,8 @@
+Projectiles.OrnateShadowKeyModdedProjectile.DisplayName: Ornate Shadow Key Modded Projectile
 
+Items: {
+	OrnateShadowKeyModdedItem: {
+		DisplayName: Ornate Shadow Key Modded Item
+		Tooltip: ""
+	}
+}

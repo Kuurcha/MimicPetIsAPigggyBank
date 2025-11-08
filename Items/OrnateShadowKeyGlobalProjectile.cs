@@ -10,16 +10,11 @@ namespace MimicPetIsAPigggyBank.Items
     {
         private static string itemName = "OrnateShadowKey";
         private static int id = ItemID.Search.GetId(itemName);
-        //public static bool shouldShowIcon = false;
         public override void AI(Projectile projectile)
         {
-            if (Main.dedServ)
-            {
-                return;
-            }
 
             bool isShadowMimic = projectile.type == ProjectileID.ShadowMimic;
-            if (isShadowMimic)
+            if (false)
             {
                 Player player = Main.LocalPlayer;
 
